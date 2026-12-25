@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "User message marker",
+    "description": "Gives the bubbles of messages you send (including command inputs such as /goal) a stronger blue tint and shows a matching “My previous message” button at the upper right of the input box, directly below the “Back to bottom” button. Clicking it jumps to the message you sent before the current position, with a brief ring around it; click again to keep going back, or use “Back to bottom” right above it to return. At the earliest loaded message it scrolls to the top and asks you to load earlier messages there first. Turning the plugin off restores the default bubble color and removes the button."
+  }
+}
